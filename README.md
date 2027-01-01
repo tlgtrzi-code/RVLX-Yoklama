@@ -12,7 +12,7 @@ Windows 10 / 11, 64 bit
 
 <br>
 
-<img src="assets/ekran/liste.png" width="240" alt="Öğretmenin telefonunda sınıf listesi"> <img src="assets/ekran/tek-tek.png" width="240" alt="Öğrencileri tek tek işaretleme ekranı"> <img src="assets/ekran/kontrol.png" width="240" alt="Onaydan önce kontrol ekranı">
+<img src="assets/ekran/liste.webp" width="240" alt="Öğretmenin telefonunda sınıf listesi"> <img src="assets/ekran/tek-tek.webp" width="240" alt="Öğrencileri tek tek işaretleme ekranı"> <img src="assets/ekran/kontrol.webp" width="240" alt="Onaydan önce kontrol ekranı">
 
 </div>
 
